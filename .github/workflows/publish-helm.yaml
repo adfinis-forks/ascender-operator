@@ -38,7 +38,7 @@ jobs:
 
       - name: Package the chart
         run: |
-          make helm-package VERSION="${TAG_NAME}"
+          make helm-package VERSION="${TAG_NAME}" IMAGE_TAG_BASE="ghcr.io/${GITHUB_REPOSITORY}"
 
       - name: Attach the chart to the release
         env:
