@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  ascender-operator:
+  - apiVersion: v2
+    appVersion: 25.6.4-rc1
+    created: "2026-12-07T13:16:02.318592211Z"
+    description: A Helm chart for the Ascender Operator
+    digest: 91e08d06a5f8d4c01741bc9a8e3bb1ea1b3d490e7c672b7ffb80bf727c65082a
+    name: ascender-operator
+    type: application
+    urls:
+    - https://github.com/adfinis-forks/ascender-operator/releases/download/25.6.4-rc1/ascender-operator-25.6.4-rc1.tgz
+    version: 25.6.4-rc1
+generated: "2026-12-07T13:16:02.317284745Z"
